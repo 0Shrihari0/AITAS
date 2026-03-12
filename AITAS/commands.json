@@ -1,0 +1,141 @@
+{
+    "commands": [
+        {
+            "intent": "list_files",
+            "patterns": [
+                "list files",
+                "show files",
+                "ls",
+                "display files"
+            ],
+            "shell": "ls -la"
+        },
+        {
+            "intent": "show_directory",
+            "patterns": [
+                "show current directory",
+                "pwd",
+                "where am i",
+                "show working directory"
+            ],
+            "shell": "pwd"
+        },
+        {
+            "intent": "create_folder",
+            "patterns": [
+                "create folder",
+                "make folder",
+                "mkdir",
+                "create directory"
+            ],
+            "shell": "mkdir -p %1"
+        },
+        {
+            "intent": "create_file",
+            "patterns": [
+                "create file",
+                "make file",
+                "touch"
+            ],
+            "shell": "touch %1"
+        },
+        {
+            "intent": "delete_file",
+            "patterns": [
+                "delete file",
+                "remove file",
+                "rm"
+            ],
+            "shell": "rm -i %1"
+        },
+        {
+            "intent": "delete_folder",
+            "patterns": [
+                "delete folder",
+                "remove folder",
+                "remove directory"
+            ],
+            "shell": "rm -ri %1"
+        },
+        {
+            "intent": "move_file",
+            "patterns": [
+                "move file",
+                "mv"
+            ],
+            "shell": "mv %1 %2"
+        },
+        {
+            "intent": "copy_file",
+            "patterns": [
+                "copy file",
+                "cp"
+            ],
+            "shell": "cp %1 %2"
+        },
+        {
+            "intent": "rename_file",
+            "patterns": [
+                "rename file",
+                "rename"
+            ],
+            "shell": "mv %1 %2"
+        },
+        {
+            "intent": "find_file",
+            "patterns": [
+                "find file",
+                "search file",
+                "locate"
+            ],
+            "shell": "find . -name \"%1\""
+        },
+        {
+            "intent": "read_file",
+            "patterns": [
+                "read file",
+                "cat",
+                "view file",
+                "show file"
+            ],
+            "shell": "cat %1"
+        },
+        {
+            "intent": "change_directory",
+            "patterns": [
+                "cd",
+                "change directory",
+                "go to",
+                "go inside",
+                "enter",
+                "go into",
+                "inside",
+                "get out",
+                "go back",
+                "back"
+            ],
+            "shell": "cd %1"
+        },
+        {
+            "intent": "clear_screen",
+            "patterns": [
+                "clear",
+                "clear screen"
+            ],
+            "shell": "clear"
+        }
+    ],
+    "dangerous_patterns": [
+        "rm -rf /",
+        "rm -rf /*",
+        "sudo rm -rf /",
+        "shutdown",
+        "reboot",
+        "halt",
+        "mkfs",
+        "dd if=",
+        ":(){:|:&};:",
+        "chmod -R 777 /",
+        "mv / "
+    ]
+}
