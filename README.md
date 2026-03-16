@@ -209,8 +209,3 @@ python3 nlp_parser.py "create a folder called data"
 - 📊 Command usage analytics and suggestions
 - 🎨 Configurable themes and prompt customisation
 
----
-
-## License
-
-This project is provided for educational purposes. Feel free to modify and extend it.
